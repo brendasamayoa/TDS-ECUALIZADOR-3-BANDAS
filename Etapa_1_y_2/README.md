@@ -40,4 +40,3 @@ Al ejecutar `simulacion.py`, se verifican todos los parámetros de diseño y se 
 - `fig4_comparacion_iir_vs_fir.png` (IIR orden 2 vs. FIR orden 500)
 - `fig5_simulacion_tres_tonos.png` (separación temporal de $100\text{ Hz} + 1\text{ kHz} + 8\text{ kHz}$)
 
-*(Nota: El procesamiento completo de los 3 audios reales, las 2 mediciones de validación, Resultados, Discusión y el video de 10 minutos corresponden a la Fase 3, disponible en la carpeta completa).*
