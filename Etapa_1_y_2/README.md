@@ -1,4 +1,4 @@
-# Proyecto Final TDS115 – Entrega de Etapas 1 y 2
+# Proyecto Final TDS115 – Entrega de Etapa 2
 **Proyecto 1: Ecualizador Digital de 3 Bandas (Filtros Biquad)**  
 **Universidad de El Salvador – Tratamiento Digital de la Señal (TDS115) – Ciclo II 2026**  
 **Docente:** Lic. José Antonio Fuentes Velásquez  
@@ -10,11 +10,8 @@
 
 ---
 
-## 1. Contenido de esta Carpeta (Solo Etapa 1 y Etapa 2)
+## 1. Contenido de esta Carpeta (Etapa 2)
 
-- **Fase 1 (Propuesta y Pitch):**
-  - `FASE_1_PROPUESTA.docx` – Propuesta completa del proyecto (planteamiento, objetivos, alcance, especificaciones, temas de clase, implicaciones, recursos y cronograma).
-  - `PRESENTACION_FASE_1_PITCH_3MIN.pptx` – Presentación de 3 diapositivas (pitch de 3 minutos).
 - **Fase 2 (Teoría, Estado del Arte, Métodos y Simulación):**
   - `FASE_2_TEORIA_Y_METODOS.docx` – Artículo avanzado hasta Métodos (Introducción completa, Marco teórico con ejemplo numérico resuelto a mano, Estado del arte con 6 fuentes IEEE y tabla comparativa, Métodos y resultados de simulación).
   - `PRESENTACION_FASE_2_AVANCE_5MIN.pptx` – Presentación de avance de 6 diapositivas (5 minutos).
