@@ -1,0 +1,90 @@
+{
+  "especificaciones_filtros": {
+    "graves_lp": {
+      "sos": [
+        0.0003093542466123563,
+        0.0006187084932247126,
+        0.0003093542466123563,
+        1.0,
+        -1.9496374358791777,
+        0.9508748528656271
+      ],
+      "fc_diseno_hz": 250.0,
+      "fc_medida_hz": 249.96,
+      "error_fc_pct": 0.016,
+      "atenuacion_1_decada_db_en_2500hz": 40.19,
+      "polos_modulo": 0.97513,
+      "polos": [
+        "0.9748+0.0246j",
+        "0.9748-0.0246j"
+      ]
+    },
+    "medios_bp": {
+      "sos": [
+        0.21487584195482276,
+        0.0,
+        -0.21487584195482276,
+        1.0,
+        -1.5539482526959372,
+        0.5702483160903544
+      ],
+      "f1_diseno_hz": 250.0,
+      "f2_diseno_hz": 4000.0,
+      "f0_diseno_hz": 1000.0,
+      "f1_medida_hz": 249.96,
+      "f2_medida_hz": 3999.81,
+      "f0_medida_hz": 1012.09,
+      "error_f1_pct": 0.016,
+      "error_f2_pct": 0.005,
+      "atenuacion_25hz_db": 20.58,
+      "atenuacion_20khz_db": 27.85,
+      "polos_modulo": [
+        0.95984,
+        0.59411
+      ],
+      "polos": [
+        "0.9598+0.0000j",
+        "0.5941+0.0000j"
+      ]
+    },
+    "agudos_hp": {
+      "sos": [
+        0.6666400407476492,
+        -1.3332800814952983,
+        0.6666400407476492,
+        1.0,
+        -1.2188793364455874,
+        0.44768082654500974
+      ],
+      "fc_diseno_hz": 4000.0,
+      "fc_medida_hz": 3999.81,
+      "error_fc_pct": 0.005,
+      "atenuacion_1_decada_db_en_400hz": 40.47,
+      "polos_modulo": 0.66909,
+      "polos": [
+        "0.6094+0.2762j",
+        "0.6094-0.2762j"
+      ]
+    }
+  },
+  "comparacion_iir_vs_fir": {
+    "iir_orden_por_banda": 2,
+    "iir_multiplicaciones_por_muestra_total": 15,
+    "iir_retardo_max_graves_muestras": 47.9,
+    "iir_retardo_max_graves_ms": 1.09,
+    "fir_numtaps": 501,
+    "fir_orden": 500,
+    "fir_multiplicaciones_por_muestra_total": 1503,
+    "fir_retardo_constante_muestras": 250.0,
+    "fir_retardo_constante_ms": 5.67
+  },
+  "cuantizacion_coeficientes": {
+    "float64_fc_hz": 249.922,
+    "float32_fc_hz": 249.922,
+    "int16_q14_fc_hz": 246.492,
+    "error_max_db_float32": 0.000244,
+    "error_max_db_int16_q14": 0.143,
+    "modulo_polo_float64": 0.975128,
+    "modulo_polo_int16_q14": 0.975124
+  }
+}
