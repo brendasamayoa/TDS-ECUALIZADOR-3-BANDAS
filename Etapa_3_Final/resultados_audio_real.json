@@ -1,0 +1,269 @@
+{
+  "registros_reales": {
+    "audio1_voz_brenda": {
+      "descripcion": "Grabación propia de voz (Audio brenda TDS.ogg, 0-10 s): Predominio vocal en Medios",
+      "ruta_wav": "audios_entrada\\audio1_voz_brenda_44100Hz_16bit.wav",
+      "snr_cuantificacion_16bits_db": 81.78,
+      "duracion_s": 10.0,
+      "muestras": 441000,
+      "energia_graves_pct": 9.3,
+      "energia_medios_pct": 90.5,
+      "energia_agudos_pct": 0.2
+    },
+    "audio2_bajo_instrumental": {
+      "descripcion": "Cocoteo Radio FM (60-70 s): Predominio de Bajo e Instrumentos Graves",
+      "ruta_wav": "audios_entrada\\audio2_bajo_instrumental_44100Hz_16bit.wav",
+      "snr_cuantificacion_16bits_db": 90.74,
+      "duracion_s": 10.0,
+      "muestras": 441000,
+      "energia_graves_pct": 67.0,
+      "energia_medios_pct": 30.2,
+      "energia_agudos_pct": 2.8
+    },
+    "audio3_percusion_ambiente": {
+      "descripcion": "Cocoteo Radio FM (40-50 s): Mezcla con Percusión y Agudos",
+      "ruta_wav": "audios_entrada\\audio3_percusion_ambiente_44100Hz_16bit.wav",
+      "snr_cuantificacion_16bits_db": 88.23,
+      "duracion_s": 10.0,
+      "muestras": 441000,
+      "energia_graves_pct": 26.1,
+      "energia_medios_pct": 63.0,
+      "energia_agudos_pct": 10.8
+    }
+  },
+  "medicion_1_ganancia_por_banda": [
+    {
+      "frecuencia_hz": 80.74951171875,
+      "ganancia_teorica_db": -0.046996706618674486,
+      "ganancia_medida_db": -0.07096250123725664,
+      "error_abs_db": 0.023965794618582156,
+      "audio": "audio1_voz_brenda",
+      "banda_evaluada": "Graves (Pasa-bajos 250 Hz)"
+    },
+    {
+      "frecuencia_hz": 247.6318359375,
+      "ganancia_teorica_db": -2.928399140685079,
+      "ganancia_medida_db": -2.9536086753923936,
+      "error_abs_db": 0.025209534707314685,
+      "audio": "audio1_voz_brenda",
+      "banda_evaluada": "Graves en Corte (250 Hz)"
+    },
+    {
+      "frecuencia_hz": 1001.2939453125,
+      "ganancia_teorica_db": -0.00014115986419010974,
+      "ganancia_medida_db": 0.0006674775189963187,
+      "error_abs_db": 0.0008086373831864284,
+      "audio": "audio1_voz_brenda",
+      "banda_evaluada": "Medios (Pasa-banda 1 kHz)"
+    },
+    {
+      "frecuencia_hz": 3999.79248046875,
+      "ganancia_teorica_db": -3.0107759666502716,
+      "ganancia_medida_db": -3.008390562914973,
+      "error_abs_db": 0.002385403735298386,
+      "audio": "audio1_voz_brenda",
+      "banda_evaluada": "Agudos en Corte (4 kHz)"
+    },
+    {
+      "frecuencia_hz": 10002.1728515625,
+      "ganancia_teorica_db": -0.057016672749765115,
+      "ganancia_medida_db": -0.05684846985042593,
+      "error_abs_db": 0.0001682028993391857,
+      "audio": "audio1_voz_brenda",
+      "banda_evaluada": "Agudos (Pasa-altos 4 kHz)"
+    },
+    {
+      "frecuencia_hz": 80.74951171875,
+      "ganancia_teorica_db": -0.046996706618674486,
+      "ganancia_medida_db": -0.04153624755922679,
+      "error_abs_db": 0.005460459059447698,
+      "audio": "audio2_bajo_instrumental",
+      "banda_evaluada": "Graves (Pasa-bajos 250 Hz)"
+    },
+    {
+      "frecuencia_hz": 247.6318359375,
+      "ganancia_teorica_db": -2.928399140685079,
+      "ganancia_medida_db": -2.9180236389056855,
+      "error_abs_db": 0.010375501779393392,
+      "audio": "audio2_bajo_instrumental",
+      "banda_evaluada": "Graves en Corte (250 Hz)"
+    },
+    {
+      "frecuencia_hz": 1001.2939453125,
+      "ganancia_teorica_db": -0.00014115986419010974,
+      "ganancia_medida_db": 0.0013246421451154583,
+      "error_abs_db": 0.001465802009305568,
+      "audio": "audio2_bajo_instrumental",
+      "banda_evaluada": "Medios (Pasa-banda 1 kHz)"
+    },
+    {
+      "frecuencia_hz": 3999.79248046875,
+      "ganancia_teorica_db": -3.0107759666502716,
+      "ganancia_medida_db": -3.0112609100023304,
+      "error_abs_db": 0.000484943352058842,
+      "audio": "audio2_bajo_instrumental",
+      "banda_evaluada": "Agudos en Corte (4 kHz)"
+    },
+    {
+      "frecuencia_hz": 10002.1728515625,
+      "ganancia_teorica_db": -0.057016672749765115,
+      "ganancia_medida_db": -0.056958622587543375,
+      "error_abs_db": 5.8050162221739976e-05,
+      "audio": "audio2_bajo_instrumental",
+      "banda_evaluada": "Agudos (Pasa-altos 4 kHz)"
+    },
+    {
+      "frecuencia_hz": 80.74951171875,
+      "ganancia_teorica_db": -0.046996706618674486,
+      "ganancia_medida_db": -0.05513471467508499,
+      "error_abs_db": 0.008138008056410503,
+      "audio": "audio3_percusion_ambiente",
+      "banda_evaluada": "Graves (Pasa-bajos 250 Hz)"
+    },
+    {
+      "frecuencia_hz": 247.6318359375,
+      "ganancia_teorica_db": -2.928399140685079,
+      "ganancia_medida_db": -2.93388977241587,
+      "error_abs_db": 0.005490631730791229,
+      "audio": "audio3_percusion_ambiente",
+      "banda_evaluada": "Graves en Corte (250 Hz)"
+    },
+    {
+      "frecuencia_hz": 1001.2939453125,
+      "ganancia_teorica_db": -0.00014115986419010974,
+      "ganancia_medida_db": 0.0009341625391895737,
+      "error_abs_db": 0.0010753224033796835,
+      "audio": "audio3_percusion_ambiente",
+      "banda_evaluada": "Medios (Pasa-banda 1 kHz)"
+    },
+    {
+      "frecuencia_hz": 3999.79248046875,
+      "ganancia_teorica_db": -3.0107759666502716,
+      "ganancia_medida_db": -3.0096278485050387,
+      "error_abs_db": 0.001148118145232857,
+      "audio": "audio3_percusion_ambiente",
+      "banda_evaluada": "Agudos en Corte (4 kHz)"
+    },
+    {
+      "frecuencia_hz": 10002.1728515625,
+      "ganancia_teorica_db": -0.057016672749765115,
+      "ganancia_medida_db": -0.057037340938366446,
+      "error_abs_db": 2.066818860133046e-05,
+      "audio": "audio3_percusion_ambiente",
+      "banda_evaluada": "Agudos (Pasa-altos 4 kHz)"
+    }
+  ],
+  "medicion_2_comparacion_scipy": [
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio1_voz_brenda",
+      "configuracion": "ganancias_0dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio1_voz_brenda",
+      "configuracion": "realce_graves_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio1_voz_brenda",
+      "configuracion": "realce_voz_medios_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio1_voz_brenda",
+      "configuracion": "realce_agudos_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio1_voz_brenda",
+      "configuracion": "perfil_V_+9dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio2_bajo_instrumental",
+      "configuracion": "ganancias_0dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio2_bajo_instrumental",
+      "configuracion": "realce_graves_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio2_bajo_instrumental",
+      "configuracion": "realce_voz_medios_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio2_bajo_instrumental",
+      "configuracion": "realce_agudos_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio2_bajo_instrumental",
+      "configuracion": "perfil_V_+9dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio3_percusion_ambiente",
+      "configuracion": "ganancias_0dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio3_percusion_ambiente",
+      "configuracion": "realce_graves_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio3_percusion_ambiente",
+      "configuracion": "realce_voz_medios_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio3_percusion_ambiente",
+      "configuracion": "realce_agudos_+12dB"
+    },
+    {
+      "error_max": 0.0,
+      "error_rms": 0.0,
+      "error_max_db": -600.0,
+      "audio": "audio3_percusion_ambiente",
+      "configuracion": "perfil_V_+9dB"
+    }
+  ],
+  "tiempos_y_rendimiento": {
+    "tiempo_iir_propio_python_puro_10s_audio_s": 0.6174,
+    "tiempo_iir_sosfilt_10s_audio_ms": 7.3,
+    "tiempo_fir_lfilter_501taps_10s_audio_ms": 69.26,
+    "factor_aceleracion_iir_vs_fir": 9.5
+  }
+}
